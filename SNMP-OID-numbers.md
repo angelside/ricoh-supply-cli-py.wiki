@@ -18,7 +18,7 @@ $> sudo apt install snmp
 
 #### Windows
 
-Use provided binaries from [net-snmp](http://www.net-snmp.org/)
+Use provided binaries from [net-snmp](https://elifulkerson.com/articles/net-snmp-windows-binary-unofficial.php)
 
 
 ### Use the tools
