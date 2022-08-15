@@ -1,5 +1,3 @@
-# SNMP OID numbers
-
 ## How did I got the SNMP OID numbers?
 
 We need the [snmpwalk](https://man.archlinux.org/man/extra/net-snmp/snmpwalk.1.en) tools.
